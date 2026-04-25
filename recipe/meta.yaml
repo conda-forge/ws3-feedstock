@@ -1,5 +1,5 @@
 {% set name = "ws3" %}
-{% set version = "1.0.4" %}
+{% set version = "1.0.5" %}
 {% set python_min = "3.9" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/ws3-{{ version }}.tar.gz
-  sha256: 13055aa451c927df576e8397e2d4bde56c55a9d30f311cf11bb771c0f3d63728
+  sha256: 416bfda9603312d3c60ab7dad5a34d78819438b69f4f209161255ef53e384059
 
 build:
   noarch: python
